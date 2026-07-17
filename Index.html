@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone - Login</title>
+    <style>
+        /* इंस्टाग्राम का मुख्य बैकग्राउंड और फॉन्ट */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fafafa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* मुख्य लॉगिन बॉक्स */
+        .login-container {
+            background-color: #ffffff;
+            border: 1px solid #dbdbdb;
+            width: 350px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        /* इंस्टाग्राम लोगो (टेक्स्ट फॉर्मेट में) */
+        .logo {
+            font-family: 'Grand Hotel', cursive, sans-serif;
+            font-size: 50px;
+            margin-bottom: 30px;
+            user-select: none;
+        }
+
+        /* इनपुट फील्ड्स और फॉर्म */
+        form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .input-field {
+            width: 100%;
+            height: 38px;
+            background-color: #fafafa;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            padding: 9px 8px;
+            margin-bottom: 6px;
+            font-size: 12px;
+            outline: none;
+        }
+
+        .input-field:focus {
+            border-color: #a8a8a8;
+        }
+
+        /* लॉग इन बटन */
+        .login-btn {
+            width: 100%;
+            height: 30px;
+            background-color: #0095f6;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 8px;
+            margin-bottom: 20px;
+        }
+
+        .login-btn:active {
+            background-color: #0077c8;
+        }
+
+        /* 'या' (OR) डिवाइडर */
+        .separator {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .separator .line {
+            height: 1px;
+            flex: 1;
+            background-color: #dbdbdb;
+        }
+
+        .separator .text {
+            color: #8e8e8e;
+            font-size: 12px;
+            font-weight: 600;
+            margin: 0 18px;
+            text-transform: uppercase;
+        }
+
+        /* फेसबुक से लॉगिन करें */
+        .fb-login {
+            color: #385185;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* पासवर्ड भूल गए? */
+        .forgot-password {
+            color: #00376b;
+            font-size: 12px;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        /* नीचे वाला बॉक्स (साइन अप करें) */
+        .signup-container {
+            background-color: #ffffff;
+            border: 1px solid #dbdbdb;
+            width: 350px;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .signup-container a {
+            color: #0095f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* मोबाइल रिस्पॉन्सिवनेस */
+        @media (max-width: 450px) {
+            body {
+                background-color: #ffffff;
+            }
+            .login-container, .signup-container {
+                border: none;
+                width: 100%;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="logo">Instagram</div>
+        
+        <form onsubmit="event.preventDefault(); alert('यह सिर्फ एक डिज़ाइन डेमो है!');">
+            <input type="text" class="input-field" placeholder="फ़ोन नंबर, यूज़रनेम या ईमेल" required>
+            <input type="password" class="input-field" placeholder="पासवर्ड" required>
+            <button type="submit" class="login-btn">लॉग इन करें</button>
+        </form>
+
+        <div class="separator">
+            <div class="line"></div>
+            <div class="text">या</div>
+            <div class="line"></div>
+        </div>
+
+        <a href="#" class="fb-login">Log in with Facebook</a>
+        <a href="#" class="forgot-password">पासवर्ड भूल गए?</a>
+    </div>
+
+    <div class="signup-container">
+        <p>क्या आपका अकाउंट नहीं है? <a href="#">साइन अप करें</a></p>
+    </div>
+
+</body>
+</html>
